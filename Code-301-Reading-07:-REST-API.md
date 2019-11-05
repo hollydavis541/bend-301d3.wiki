@@ -2,7 +2,7 @@ What does REST stand for? Representational State Transfer
 
 What is REST API? It's a set of guidelines that developers use when creating APIs.
 
-What are those guidelines? From https://restfulapi.net/
+What are those guidelines? The following bullets are from https://restfulapi.net/
 
 - Client–server – By separating the user interface concerns from the data storage concerns, we improve the portability of the user interface across multiple platforms and improve scalability by simplifying the server components.
 - Stateless – Each request from client to server must contain all of the information necessary to understand the request, and cannot take advantage of any stored context on the server. Session state is therefore kept entirely on the client.
