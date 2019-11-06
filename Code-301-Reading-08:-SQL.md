@@ -1,0 +1,6 @@
+SQL (Structured Query Language) is a set of commands that allows you to interact with a relational database. A relational database is essentially a table with columns that represent the type of data stored and rows storing the data, much like an Excel spreadsheet with is also a database. SQL commands can do things such as locate a subset of information within the database, change or delete information, and indicate the data type for a column. 
+
+Some highlights
+- A database "schema" refers to the structure of the information table itself and the datatypes that have been set for each column (e.g. integer, text, etc.)
+- To select everything in a table: SELECT * FROM mytable;
+- Interesting note from SQL Lesson 3: "We should note that while most database implementations are quite efficient when using [search] operators, full-text search is best left to dedicated libraries like Apache Lucene or Sphinx. These libraries are designed specifically to do full text search, and as a result are more efficient and can support a wider variety of search features including internationalization and advanced queries."
