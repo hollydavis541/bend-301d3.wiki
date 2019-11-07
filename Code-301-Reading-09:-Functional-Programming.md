@@ -1,0 +1,10 @@
+**What are higher order functions?**  
+
+"A Higher-Order function is a function that receives a function as an argument or returns the function as output." [(source)](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad)
+
+**Which functions are we talking about?**
+- [Array.prototype.map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map): "The map() method creates a new array with the results of calling a provided function on every element in the calling array."
+- [Array.prototype.filter()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter): "The filter() method creates a new array with all elements that pass the test implemented by the provided function."
+- [Array.prototype.reduce()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce): "The reduce() method executes a reducer function (that you provide) on each element of the array, resulting in a single output value."
+
+Higher order functions allow us to implement functional programming rules. Functional programming "is a form of programming in which you can pass functions as parameters to other functions and also return them as values. In functional programming, we think and code in terms of functions" [(source)](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad). The aim of functional programming is: 1) that your function returns the same result if giving the same arguments and 2) that your function doesn't cause any observable side effect (an example of a side effect would be if your function modifies a global object). The goal is that "every function is isolated and unable to impact other parts of our system" [(source)](https://medium.com/the-renaissance-developer/concepts-of-functional-programming-in-javascript-6bc84220d2aa).
