@@ -8,9 +8,10 @@ EJS stands for Embedded JavaScript. It is a templating engine used by node.js th
 ```
 The various options for templating can be found [here](https://www.npmjs.com/package/ejs).
 
-[Layouts](https://www.npmjs.com/package/express-ejs-layouts) provides a useful wrapper for templates. This feature is not native to EJS, so you have to install this package using the following command:  
-$ npm i express-ejs-layouts. The to use them add the following to your server.js  
+[Layouts](https://www.npmjs.com/package/express-ejs-layouts) provides a useful wrapper for templates. This feature is not native to EJS, so you have to install this package using the following command: `$ npm i express-ejs-layouts`
 
 And then to require/use it in your server.js:  
+```
 var expressLayouts = require('express-ejs-layouts');
 app.use(expressLayouts);
+```
