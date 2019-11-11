@@ -11,6 +11,6 @@ The various options for templating can be found [here](https://www.npmjs.com/pac
 [Layouts](https://www.npmjs.com/package/express-ejs-layouts) provides a useful wrapper for templates. This feature is not native to EJS, so you have to install this package using the following command:  
 $ npm i express-ejs-layouts. The to use them add the following to your server.js  
 
-And the to require/use it in your server.js:  
+And then to require/use it in your server.js:  
 var expressLayouts = require('express-ejs-layouts');
 app.use(expressLayouts);
