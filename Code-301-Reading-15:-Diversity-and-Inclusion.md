@@ -9,6 +9,7 @@ I actually listened to _The Confidence Code_ book that this article summarizes o
 
 
 **Wage Gap in Tech**  
+This is an issue across all industries and the gap is even larger for women who are also minorities.  
 - https://www.forbes.com/sites/tanyatarr/2018/04/04/by-the-numbers-what-pay-inequality-looks-like-for-women-in-tech/#7bd89bd660b1
 "Another stunning but perhaps unsurprising finding was that 63% of the time, men were offered higher salaries than women for the same role at the same company. The report found that companies were offering women between 4% and a whopping 45% less starting pay for the same job. Women in tech also tended to undervalue their market worth, asking for less pay 66% of the time, and would often ask for 6% less salary than their male counterparts. At the same time, women tech workers know they are being underpaid, regardless of whether or not they underbid themselves. When women applicants were asked about whether they knew if they were being paid less than their male colleagues for the same job, 54% reported that they knew they were. This is in sharp contrast to the 19% of men who had experienced the same dynamic."
 - https://hired.com/page/wage-inequality-report/distribution-gender-wage-gap
